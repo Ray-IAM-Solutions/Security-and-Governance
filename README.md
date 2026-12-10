@@ -5,8 +5,21 @@ Demonstrates practical IAM security and governance using Microsoft AD DS, applyi
 # Program Walk-Through:
 
 <p align="center">
-Creation of OUs and sub-OUs within _Employees OU: <br/>
-<img src="https://i.imgur.com/aGCRIrY.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Protecting Administrator Account: <br/>
+ 
+Security objective: Protect privileged identities that can make changes to domain users, groups, policies and infrastructure.
+<br><br />
+
+Risk: If an administrator account is compromised, an attacker could gain unauthorized control over domain resources.
+<br><br />
+Business impact: Reduces privileged identity compromise and limits unauthorized administrative changes.
+<br><br />
+Admin Account and Properties
+<img src="https://i.imgur.com/n8SyXV2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Verification of Admin Membership of Domain Admin
+<img src="https://i.imgur.com/sfQ8TtY.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
