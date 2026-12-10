@@ -36,6 +36,14 @@ Standard Employee Account
 <img src="https://i.imgur.com/PbqNTG1.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+Access to an Authorized Departmental resource Validated
+<img src="https://i.imgur.com/dUoAcbW.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Validating that attempt to Perform an Administrative Task by a Standard User Failed
+<img src="https://i.imgur.com/KDUOxoV.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 
 </p>
 
