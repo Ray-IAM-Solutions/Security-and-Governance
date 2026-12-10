@@ -23,6 +23,19 @@ Verification of Admin Membership of Domain Admin
 <br />
 <br />
 
+<p align="center">
+Secure Standard Employee Accounts: <br/>
+ 
+Security objective: Protect employee identities and prevent unnecessary privileges.
+<br><br />
+Risk: Ordinary users may gain unauthorized access to sensitive resources or administrative functions.
+<br><br />
+Business impact: Protects organizational information and prevents ordinary employees from receiving excessive privileges.
+<br><br />
+Standard Employee Account
+<img src="https://i.imgur.com/PbqNTG1.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 
 </p>
 
