@@ -58,7 +58,7 @@ Group Managed Service Account OU With testgmsa (gMSA) created
 <img src="https://i.imgur.com/bwWsRAG.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Creating a security group for authorized computers. The security group determines which computers are allowed to retrieve the gMSA password
+Creating a security group for authorized computers and add an application server to the group. The security group determines which computers are allowed to retrieve the gMSA password
 <img src="https://i.imgur.com/EwmJHii.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
