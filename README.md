@@ -18,6 +18,7 @@ Admin Account and Properties
 <img src="https://i.imgur.com/n8SyXV2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+
 Verification of Admin Membership of Domain Admin
 <img src="https://i.imgur.com/sfQ8TtY.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
@@ -44,6 +45,24 @@ Validating that attempt to Perform an Administrative Task by a Standard User Fai
 <img src="https://i.imgur.com/KDUOxoV.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+<p align="center">
+Group Managed Service Account (gMSA): <br/>
+ 
+Security Objective: Implement secure service identity management through automated password rotation, restricted credential retrieval, and least-privilege access.
+<br><br />
+Group Managed Service Account OU With testgmsa (gMSA) created
+<img src="https://i.imgur.com/bwWsRAG.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Creating a security group for authorized computers
+<img src="https://i.imgur.com/EwmJHii.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+Risk: Weak password management, unauthorized credential access, excessive privileges, and service authentication failures.
+<br><br />
+Business Impact: Reduces credential compromise risks, minimizes administrative workload, improves service reliability, and strengthens organizational IAM security governance.
+<br><br />
 
 </p>
 
