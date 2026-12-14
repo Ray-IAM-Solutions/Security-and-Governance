@@ -54,14 +54,32 @@ Risk: Weak password management, unauthorized credential access, excessive privil
 <br><br />
 Business Impact: Reduces credential compromise risks, minimizes administrative workload, improves service reliability, and strengthens organizational IAM security governance.
 <br><br />
-Group Managed Service Account OU With testgmsa (gMSA) created
-<img src="https://i.imgur.com/bwWsRAG.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Group Managed Service Account OU (gMSA) created
+<img src="https://i.imgur.com/kk5ZbGY.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Creating a security group for authorized computers and add an application server to the group. The security group determines which computers are allowed to retrieve the gMSA password
-<img src="https://i.imgur.com/EwmJHii.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Creating a security group for authorized computers and adding the application server to the group. The security group determines which computers are allowed to retrieve the gMSA password
+<img src="https://i.imgur.com/mKCqpYL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+Creating the kdsRoot Account
+<img src="https://i.imgur.com/Us6YcGp.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+Creating the gMSA Account
+<img src="https://i.imgur.com/gXLEjcN.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Command used to install the gMSA
+<img src="https://i.imgur.com/NX5TV31.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Account Tested and Result
+<img src="https://i.imgur.com/YJqbqOl.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
 
 
 
