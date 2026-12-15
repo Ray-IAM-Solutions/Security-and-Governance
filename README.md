@@ -90,14 +90,24 @@ Assigning the gMSA (FALEYIAMtestgmsa$) to the Application Pool
 
 <p align="center">
 Configuring password policy: <br/>
- 
-Security objective: Protect privileged identities that can make changes to domain users, groups, policies and infrastructure.
-<br><br />
 
-Risk: If an administrator account is compromised, an attacker could gain unauthorized control over domain resources.
-<br><br />
-Business impact: Reduces privileged identity compromise and limits unauthorized administrative changes.
-<br><br />
+Security objective: Protect domain identities against password guessing and credential compromise.
+<br />
+<br />
+Risk: Weak or reused passwords can enable unauthorized access.
+<br />
+<br />
+Business impact: Improves resistance to password-based attacks and promotes consistent identity security.
+<br />
+<br />
+Configuring a suitable password policy. A reasonable lab baseline. 
+<img src="https://i.imgur.com/A5QlyUw.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Validation of The Password Policy 
+<img src="https://i.imgur.com/NNZlwdg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 
 
 </p>
