@@ -41,7 +41,7 @@ Access to an Authorized Departmental resource Validated
 <img src="https://i.imgur.com/dUoAcbW.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Validating that attempt to Perform an Administrative Task by a Standard User Failed
+Validating that an attempt to Perform an Administrative Task by a Standard User Failed
 <img src="https://i.imgur.com/KDUOxoV.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
@@ -88,7 +88,16 @@ Assigning the gMSA (FALEYIAMtestgmsa$) to the Application Pool
 <br />
 <br />
 
+<p align="center">
+Configuring password policy: <br/>
+ 
+Security objective: Protect privileged identities that can make changes to domain users, groups, policies and infrastructure.
+<br><br />
 
+Risk: If an administrator account is compromised, an attacker could gain unauthorized control over domain resources.
+<br><br />
+Business impact: Reduces privileged identity compromise and limits unauthorized administrative changes.
+<br><br />
 
 
 </p>
