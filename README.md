@@ -79,6 +79,14 @@ Account Tested and Result
 <img src="https://i.imgur.com/YJqbqOl.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+Configuring IIS Application Pool
+<img src="https://i.imgur.com/hPLbThm.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Assigning the gMSA (FALEYIAMtestgmsa$) to the Application Pool
+<img src="https://i.imgur.com/HgqCK7F.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 
 
 
