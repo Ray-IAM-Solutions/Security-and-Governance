@@ -108,6 +108,10 @@ Validation of The Password Policy
 <img src="https://i.imgur.com/NNZlwdg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+Test password changes with a controlled account. Testing for password length requirement.
+<img src="https://i.imgur.com/hHv6xfu.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 
 
 </p>
