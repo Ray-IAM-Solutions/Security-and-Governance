@@ -114,6 +114,35 @@ Test password changes with a controlled account. Testing for password length req
 <br />
 
 
+<p align="center">
+Configure Account Lockout Policy: <br/>
+ 
+Security objective: Reduce repeated password-guessing attempts against domain accounts.
+<br />
+<br />
+Risk: Attackers may repeatedly attempt to authenticate using guessed passwords.
+<br />
+<br />
+Business impact: Reduces automated password-guessing attempts and improves protection of employee identities.
+<br />
+<br />
+Account lockout configuration. 
+<img src="https://i.imgur.com/3tEpaCx.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Inspecting the resultant policy 
+<img src="https://i.imgur.com/Z0f42Qe.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Verification of account lockout.
+<img src="https://i.imgur.com/hHv6xfu.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+The account becomes available again after the authorized administrative unlock.
+<img src="https://i.imgur.com/nizhF8e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
 </p>
 
 <!--
