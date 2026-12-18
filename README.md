@@ -142,6 +142,27 @@ The account becomes available again after the authorized administrative unlock.
 <img src="https://i.imgur.com/nizhF8e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+<p align="center">
+Configure Workstation Security: <br/>
+Security objective: Protect organizational workstations from unauthorized use.
+<br><br />
+
+Risk: Unsecured workstations may expose business information and provide attackers with opportunities to compromise domain identities.
+<br><br />
+Business impact: Improves endpoint protection and reduces unauthorized workstation access.
+<br><br />
+Configure screen lock and inactivity timeout. Automatically lock inactive workstations to prevent unauthorized access
+<img src="https://i.imgur.com/bZIqQGe.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Configure Windows Defender Firewall
+<img src="https://i.imgur.com/j4TbdmA.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+Verification of the configuration of Windows Defender Firewall on windows pc
+<img src="https://i.imgur.com/XDLimwu.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 
 </p>
 
