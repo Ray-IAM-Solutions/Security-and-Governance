@@ -187,6 +187,22 @@ Security objective: Demonstrates that domain clients can discover Kerberos servi
 <br />
 <br />
 
+Kerberos Group Policy
+<br />
+<br />
+Security objective: Demonstrates centralized authentication policy management.
+<img src="https://i.imgur.com/N2y6i84.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+Kerberos encryption configuration
+<br />
+<br />
+Security objective: Demonstrates awareness of cryptographic protection for Kerberos tickets.
+<img src="https://i.imgur.com/YiOfVTD.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
 </p>
 
 <!--
