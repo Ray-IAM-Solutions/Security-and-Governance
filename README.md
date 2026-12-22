@@ -7,7 +7,7 @@ Demonstrates practical IAM security and governance using Microsoft AD DS, applyi
 <p align="center">
 Protecting Administrator Account: <br/>
  
-Security objective: Protect privileged identities that can make changes to domain users, groups, policies and infrastructure.
+Security objective: Protect privileged identities that can make changes to domain users, groups, policies, and infrastructure.
 <br><br />
 
 Risk: If an administrator account is compromised, an attacker could gain unauthorized control over domain resources.
@@ -37,11 +37,11 @@ Standard Employee Account
 <img src="https://i.imgur.com/PbqNTG1.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Access to an Authorized Departmental resource Validated
+Access to an Authorized Departmental resource validated
 <img src="https://i.imgur.com/dUoAcbW.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Validating that an attempt to Perform an Administrative Task by a Standard User Failed
+Validating that an attempt to perform an Administrative Task by a Standard User Failed
 <img src="https://i.imgur.com/KDUOxoV.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
@@ -214,8 +214,16 @@ Security objective: Demonstrates service identity registration for Kerberos auth
 Kerberos Ticket Granting Ticket (TGT)
 <br />
 <br />
-Security objective: Demonstrates service-level kerberos authentication
+Security objective: Demonstrates service-level Kerberos authentication
 <img src="https://i.imgur.com/Bq8eAQO.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+Kerberos authentication events
+<br />
+<br />
+Security objective: Demonstrates authentication monitoring and auditing.
+<img src="https://i.imgur.com/BKsOVMP.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
