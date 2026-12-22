@@ -144,9 +144,10 @@ The account becomes available again after the authorized administrative unlock.
 <br />
 <p align="center">
 Configure Workstation Security: <br/>
+<br><br />
+ 
 Security objective: Protect organizational workstations from unauthorized use.
 <br><br />
-
 Risk: Unsecured workstations may expose business information and provide attackers with opportunities to compromise domain identities.
 <br><br />
 Business impact: Improves endpoint protection and reduces unauthorized workstation access.
@@ -161,6 +162,28 @@ Configure Windows Defender Firewall
 <br />
 Verification of the configuration of Windows Defender Firewall on windows pc
 <img src="https://i.imgur.com/XDLimwu.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+
+<p align="center">
+Kerberos configuration: <br/>
+ 
+Security objective: Demonstrates that the Domain Controller provides Kerberos authentication services.
+
+<br />
+<br />
+
+KDC service running. 
+
+<img src="https://i.imgur.com/xHsY4E2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+DNS Kerberos SRV records
+<br />
+<br />
+Security objective: Demonstrates that domain clients can discover Kerberos services through DNS.
+<img src="https://i.imgur.com/6OyixJL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
