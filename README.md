@@ -214,7 +214,7 @@ Security objective: Demonstrates service identity registration for Kerberos auth
 Kerberos Ticket Granting Ticket (TGT)
 <br />
 <br />
-Security objective: Demonstrates successful domain authentication and TGT issuance.
+Security objective: Demonstrates service-level kerberos authentication
 <img src="https://i.imgur.com/Bq8eAQO.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
