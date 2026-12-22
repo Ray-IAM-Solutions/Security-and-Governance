@@ -215,7 +215,7 @@ Kerberos Ticket Granting Ticket (TGT)
 <br />
 <br />
 Security objective: Demonstrates successful domain authentication and TGT issuance.
-<img src="https://i.imgur.com/P0L9TPl.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/Bq8eAQO.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 
