@@ -203,6 +203,23 @@ Security objective: Demonstrates awareness of cryptographic protection for Kerbe
 <br />
 <br />
 
+Service Principal Names (SPNs)
+<br />
+<br />
+Security objective: Demonstrates service identity registration for Kerberos authentication.
+<img src="https://i.imgur.com/P0L9TPl.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+Kerberos Ticket Granting Ticket (TGT)
+<br />
+<br />
+Security objective: Demonstrates successful domain authentication and TGT issuance.
+<img src="https://i.imgur.com/P0L9TPl.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+
 </p>
 
 <!--
