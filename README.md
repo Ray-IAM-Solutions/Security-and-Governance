@@ -166,68 +166,6 @@ Verification of the configuration of Windows Defender Firewall on windows pc
 <br />
 
 
-<p align="center">
-Kerberos configuration: <br/>
- 
-Security objective: Demonstrates that the Domain Controller provides Kerberos authentication services.
-
-<br />
-<br />
-
-KDC service running. 
-
-<img src="https://i.imgur.com/xHsY4E2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-DNS Kerberos SRV records
-<br />
-<br />
-Security objective: Demonstrates that domain clients can discover Kerberos services through DNS.
-<img src="https://i.imgur.com/6OyixJL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-
-Kerberos Group Policy
-<br />
-<br />
-Security objective: Demonstrates centralized authentication policy management.
-<img src="https://i.imgur.com/N2y6i84.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-
-Kerberos encryption configuration
-<br />
-<br />
-Security objective: Demonstrates awareness of cryptographic protection for Kerberos tickets.
-<img src="https://i.imgur.com/YiOfVTD.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-
-Service Principal Names (SPNs)
-<br />
-<br />
-Security objective: Demonstrates service identity registration for Kerberos authentication.
-<img src="https://i.imgur.com/P0L9TPl.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-
-Kerberos Ticket Granting Ticket (TGT)
-<br />
-<br />
-Security objective: Demonstrates service-level Kerberos authentication
-<img src="https://i.imgur.com/Bq8eAQO.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-
-Kerberos authentication events
-<br />
-<br />
-Security objective: Demonstrates authentication monitoring and auditing.
-<img src="https://i.imgur.com/BKsOVMP.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-
-
 </p>
 
 <!--
